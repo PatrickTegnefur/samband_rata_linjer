@@ -1,0 +1,1 @@
+window.MathJax={tex:{inlineMath:[["\(","\)"]],displayMath:[["\[","\]"]],processEscapes:true}};window.typesetMath=function(e){if(window.MathJax&&MathJax.typesetPromise){return MathJax.typesetPromise([e])}return Promise.resolve()};

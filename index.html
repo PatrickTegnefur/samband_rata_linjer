@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rita linjen y = kx + m</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="mathjax-config.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <h1>&nbsp&nbspRita linjen ( y = kx + m )</h1>
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <div class="canvas-wrap">
+        <canvas id="plane" aria-label="Koordinatsystem"></canvas>
+      </div>
+
+      <div class="view-controls card">
+        <h3>Vy</h3>
+        <div class="row">
+          <button id="resetViewBtn" class="btn">Återställ vy</button>
+          <button id="zoomInBtn" class="btn">Zooma in</button>
+          <button id="zoomOutBtn" class="btn">Zooma ut</button>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="snapToGridChk" checked />
+          <span>Fäst mot rutnät</span>
+        </label>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="card">
+        <h3>Svårighet</h3>
+        <div class="row">
+          <button class="btn diff" data-level="easy">Lätt</button>
+          <button class="btn diff" data-level="medium">Medel</button>
+          <button class="btn diff" data-level="hard">Svår</button>
+        </div>
+        <div class="row">
+          <button id="startRoundBtn" class="btn accent">Start</button>
+        </div>
+        <p class="hint">Lätt: heltal. Medel: rationella. Svår: decimaler.</p>
+      </div>
+
+      <div class="card">
+        <h3>Uppgift</h3>
+        <div id="taskText" class="task"></div>
+        <div class="row">
+          <button id="checkBtn" class="btn primary" disabled>Kontrollera</button>
+          <button id="resetPointsBtn" class="btn secondary" disabled>Återställ punkter</button>
+          <button id="toggleSolutionBtn" class="btn secondary">Visa facit</button>
+          <button id="nextBtn" class="btn primary" disabled>Nästa uppgift</button>
+        </div>
+        <div id="feedback" class="feedback"></div>
+        <div class="status">
+          <span id="progress">Fråga: –/10</span>
+          <span id="score">Poäng: 0</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Instruktion</h3>
+        <ul class="ins">
+          <li>Dra punkt <b>A</b> eller <b>B</b> för att rita din linje.</li>
+          <li>Håll ned Mellanslag och dra på skärmen för att ändra vy.</li>
+          <li>Scrolla för att zooma med fokus på muspekaren.</li>
+                  </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="app-footer">
+    <Large>&nbsp Algebra - Övning för räta linjer</large>
+    <br>
+    <br>
+    <medium>&nbsp&nbsp © Patrick Tegnefur - 2006 </medium>
+    <br>
+    <small>&nbsp&nbsp Förstelärare i matematik och IT-pedagog </small>
+    <br>
+    <small>&nbsp&nbsp Alfred Dalinskolan Huskvarna</small> 
+    <br>
+    <small>&nbsp&nbsp mail: patrick.tegnefur@jonkoping.se</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
